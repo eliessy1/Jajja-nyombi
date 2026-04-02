@@ -1,2 +1,2 @@
 # Jajja-nyombi
-WORSHIPING AS MY MAIN WORK AS AMAN TO GOD
+serving is the source of life
